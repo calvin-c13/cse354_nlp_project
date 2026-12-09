@@ -1,0 +1,59 @@
+1. What is the probability of?
+A. class
+B. names
+C. content
+D. events
+
+2. What is the probability of an event being repeated?
+A. Work factor
+B. overall prediction
+C. Conditional probability
+D. false positives
+
+3. How does a dataset represent a group of observations?
+A. patterns
+B. Correlation
+C. Availability
+D. Aggregation
+
+4. What is the target term for systematic prediction error?
+A. Kerckhoffs
+B. Variance
+C. Bias
+D. Lasso
+
+5. What is a simple model?
+A. mistakes
+B. direction
+C. value
+D. baseline
+
+6. What is the target term for the algorithm?
+A. external networks
+B. internal networks
+C. classification metrics
+D. Gradient descent
+
+7. What is the direction of change in the cost?
+A. dividing
+B. properties
+C. derivative
+D. networks
+
+8. What is the target term for a person who is not a thief?
+A. number
+B. organization
+C. Confidentiality
+D. individual
+
+9. What is the target term for the authentication process?
+A. Certificate-based authentication
+B. false positives
+C. domain owners
+D. Vulnerability assessment
+
+10. What is the target term for the TLS protocol?
+A. IP
+B. WebAuthn
+C. HTTPS
+D. DNS

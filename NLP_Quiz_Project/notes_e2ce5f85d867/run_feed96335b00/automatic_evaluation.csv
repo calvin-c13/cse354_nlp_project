@@ -1,0 +1,5 @@
+setup,total_attempts,passed,failed,pass_rate_pct
+greedy,80,10,70,12.5
+beam_4,80,14,66,17.5
+sample_0.7,80,13,67,16.25
+sample_1.0,80,15,65,18.75

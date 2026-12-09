@@ -1,0 +1,5 @@
+setup,questions,accurate_questions,accuracy_pct,relevance_pct,avg_plausible_distractors,pairs_reviewed,distinct_fact_pct
+beam_4,14,11,78.6,78.6,0.5,1.0,0.0
+greedy,10,4,40.0,40.0,0.2,2.0,0.0
+sample_0.7,13,5,38.5,38.5,0.1,1.0,0.0
+sample_1.0,15,2,13.3,13.3,0.0,,

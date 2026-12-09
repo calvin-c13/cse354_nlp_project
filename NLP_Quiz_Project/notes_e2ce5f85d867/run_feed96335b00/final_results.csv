@@ -1,0 +1,5 @@
+setup,total_attempts,passed,pass_rate_pct,reviewed,accuracy_pct,relevance_pct,avg_plausible_distractors,pairs_reviewed,distinct_fact_pct,accurate_yield_pct
+greedy,80,10,12.5,10,40.0,40.0,0.2,2.0,0.0,5.0
+beam_4,80,14,17.5,14,78.6,78.6,0.5,1.0,0.0,13.75
+sample_0.7,80,13,16.25,13,38.5,38.5,0.1,1.0,0.0,6.25
+sample_1.0,80,15,18.75,15,13.3,13.3,0.0,,,2.5

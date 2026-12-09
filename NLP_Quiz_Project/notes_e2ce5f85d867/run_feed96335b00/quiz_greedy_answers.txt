@@ -1,0 +1,10 @@
+1. D. events
+2. C. Conditional probability
+3. D. Aggregation
+4. C. Bias
+5. D. baseline
+6. D. Gradient descent
+7. C. derivative
+8. C. Confidentiality
+9. A. Certificate-based authentication
+10. C. HTTPS
