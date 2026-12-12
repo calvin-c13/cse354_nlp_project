@@ -1,0 +1,26 @@
+[Question generation]
+Write one short practice question about the fact in the evidence sentence.
+Ask for the target term using a distinguishing detail from that sentence.
+The correct answer must be "{target}".
+Do not reveal the answer in the question. Output only the question.
+
+Notes: {passage}
+Question:
+
+[Answer verification]
+Answer the question with a short term copied from the evidence.
+Evidence: {evidence}
+Question: {question}
+Answer:
+
+[Optional model-generated distractors]
+Write one plausible but incorrect answer to the question.
+Use a short answer of the same general type as the correct answer.
+Avoid synonyms of the correct answer. Avoid repeating earlier choices.
+Output only the new incorrect choice.
+
+Notes: {passage}
+Question: {question}
+Correct answer: {target}
+Earlier incorrect choices: {previous}
+New incorrect choice:
